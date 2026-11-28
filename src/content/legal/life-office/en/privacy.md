@@ -3,7 +3,7 @@ title: Privacy Policy
 appSlug: life-office
 docType: privacy
 locale: en
-updated: 2026-11-07
+updated: 2026-11-28
 ---
 
 ## 1. Introduction
@@ -12,13 +12,14 @@ LIFE OFFICE (the "App") respects your privacy. This policy explains what informa
 
 ## 2. Information We Collect
 
-The App **does not require account registration**. The following data is stored **on your device only** and is not sent to our servers (except for in-app purchases).
+The App **does not require account registration**. The following data is stored **on your device only** and is not sent to our servers (except for in-app purchases). When you turn on **iCloud Sync**, data syncs to **Apple iCloud (CloudKit)** for the same Apple ID (it is not sent to our servers).
 
 | Data | Purpose | Storage |
 |------|---------|---------|
 | Punch records (date/time, pre-clock-in notes, clock-out comments) | App functionality | On-device SQLite |
 | Profile name | Home screen display and receipt printing | On-device storage |
 | Settings (target time, work days, reminders, shake-to-punch, theme, barcode content) | App functionality | On-device storage |
+| iCloud Sync (optional) | Sync across your devices | Your iCloud / CloudKit (Apple) |
 | Receipt image saves | Saved to your photo library when you choose | Device Photos app |
 
 Punch receipt barcodes are **generated on your device** from your profile name and punch date/time. They are not sent externally for generation or display.
